@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+input {
+  width: 300px;
+  padding: 10px;
+  margin: 20px;
+}
+
+.countriesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.countryCard {
+  width: 150px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+}
+
+.countryCard img {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.countryCard p {
+  font-weight: bold;
+}
